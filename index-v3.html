@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adonis González Cambón</title>
+<meta name="description" content="Técnico de compras, logística y transporte con 11 años de experiencia. Cursando el Máster en IA Aplicada y Optimización de Procesos (Visual Business School).">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Adonis González Cambón · Compras, logística y transporte">
+<meta property="og:description" content="11 años en compras, logística y transporte. Certificado de competencia profesional para el transporte por carretera. Cursando el Máster en IA Aplicada y Optimización de Procesos (Visual Business School).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230c0d0e%27/%3E%3Ctext x=%2732%27 y=%2743%27 font-family=%27Arial Black,sans-serif%27 font-size=%2728%27 fill=%27%23ff6a1f%27 text-anchor=%27middle%27%3EAG%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.replace("no-js","js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --negro: #0c0d0e;
+  --negro-2: #17191b;
+  --linea: #2c3034;
+  --crema: #f0eee9;
+  --gris: #b9bcbf;
+  --gris-osc: #5d6266;
+  --acento: #ff6a1f;          /* naranja contenedor: único color fuerte */
+  --display: "Archivo Black", "Arial Black", Impact, sans-serif;
+  --texto: Montserrat, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --lado: clamp(16px, 6vw, 120px);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--negro); color: var(--crema); font-family: var(--texto); -webkit-font-smoothing: antialiased; overflow-x: hidden; line-height: 1.5; }
+a { color: inherit; }
+b { font-weight: 800; }
+.acento { color: var(--acento); }
+
+/* Etiquetas pequeñas */
+.eti { font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+
+/* Secciones: una idea por pantalla */
+.sec { position: relative; min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
+.claro { background: var(--crema); color: var(--negro); }
+.envoltura { width: 100%; padding: clamp(96px, 13vh, 150px) var(--lado); }
+
+/* Titulares */
+.gigante, .grande { font-family: var(--display); font-weight: 400; letter-spacing: -.03em; line-height: .92; }
+.gigante { font-size: clamp(40px, 13vw, 240px); }
+.grande { font-size: clamp(44px, 8vw, 150px); }
+.medio { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 4vw, 64px); line-height: 1; letter-spacing: -.02em; }
+.frase { font-size: clamp(18px, 1.8vw, 26px); color: var(--gris); max-width: 760px; margin-top: 28px; }
+.claro .frase { color: #4a4e52; }
+
+/* Entrada: fundido corto, sin efectos */
+.js .r { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; transition-delay: var(--d, 0s); }
+.js .r.in { opacity: 1; transform: none; }
+@media print { .js .r { opacity: 1; transform: none; transition: none; } #marco, .bajar { display: none; } #frase { display: none; } .paso, .cifra, .lista li, .area, .cert { break-inside: avoid; } h2, .eti { break-after: avoid; } body { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .sec { min-height: auto; } }
+@media (prefers-reduced-motion: reduce) { .js .r { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+/* Marco fijo */
+#marco { position: fixed; inset: 0; z-index: 50; pointer-events: none; font-size: 12px; font-weight: 600; letter-spacing: .14em; color: #fff; mix-blend-mode: difference; }
+.esq { position: absolute; width: 20px; height: 20px; border: 0 solid #fff; }
+.e1 { left: 16px; top: 16px; border-width: 2px 0 0 2px; } .e2 { right: 16px; top: 16px; border-width: 2px 2px 0 0; }
+.e3 { left: 16px; bottom: 16px; border-width: 0 0 2px 2px; } .e4 { right: 16px; bottom: 16px; border-width: 0 2px 2px 0; }
+.m-tl, .m-tr, .m-bl { position: absolute; }
+.m-tl { left: 46px; top: 18px; } .m-tr { right: 46px; top: 18px; } .m-bl { left: 46px; bottom: 18px; }
+.m-br { position: absolute; right: 46px; bottom: 24px; width: min(200px, 28vw); height: 2px; background: rgba(255,255,255,.3); }
+#barra { position: absolute; inset: 0; background: #fff; transform-origin: left; transform: scaleX(0); }
+@media (max-width: 640px) { .m-tl, .m-tr, .m-bl, .m-br { display: none; } }
+
+/* 01 Portada */
+.portada { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: 40px; }
+.portada .gigante { font-size: clamp(40px, 9.6vw, 200px); }
+.foto { width: clamp(200px, 24vw, 340px); aspect-ratio: 3/4; margin: 0; }
+.foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; border-radius: 18px; filter: grayscale(.2) contrast(1.04); display: block; }
+.roles { margin-top: 30px; font-size: clamp(15px, 1.6vw, 22px); color: var(--gris); }
+.roles b { color: var(--crema); display: inline-block; }
+.roles .sep { color: var(--gris-osc); padding: 0 .35em; }
+.iniciales { width: clamp(140px, 18vw, 280px); aspect-ratio: 4/5; border: 1px solid var(--linea); border-radius: 18px; display: grid; place-items: center; font-family: var(--display); font-size: clamp(48px, 6vw, 96px); color: var(--gris-osc); background: var(--negro-2); }
+.bajar { position: absolute; left: var(--lado); bottom: 56px; color: var(--gris); }
+.bajar span { display: inline-block; animation: bota 1.6s ease-in-out infinite; }
+@keyframes bota { 50% { transform: translateY(5px); } }
+@media (max-width: 760px) { .portada { grid-template-columns: 1fr; } .portada .gigante { font-size: clamp(40px, 12.4vw, 200px); } .foto { order: -1; width: 112px; } .foto img { border-radius: 14px; } }
+
+/* 02 Cifras */
+.cifras { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); max-width: 1100px; gap: clamp(28px, 4vw, 60px); margin-top: clamp(40px, 7vh, 80px); }
+.cifra b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(48px, 7vw, 120px); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cifra small { font-size: .45em; letter-spacing: 0; }
+.cifra > span { display: block; margin-top: 10px; font-size: clamp(15px, 1.3vw, 19px); color: #4a4e52; max-width: 22ch; }
+@media (max-width: 480px) { .cifras { grid-template-columns: 1fr; } }
+
+/* 04 Frase fijada */
+.pin { min-height: 220vh; display: block; overflow: clip; }
+.pegado { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+.fp { position: absolute; inset: 0; display: flex; align-items: center; padding: 0 var(--lado); }
+.fp .gigante { font-size: clamp(54px, 11vw, 210px); }
+.fp1 { background: var(--crema); color: var(--negro); }
+.fp2 { background: var(--acento); color: var(--negro); visibility: hidden; }
+
+/* 05 Recorrido */
+.tiempo { list-style: none; margin-top: clamp(48px, 8vh, 90px); border-left: 1px solid var(--linea); }
+.paso { position: relative; padding: 0 0 clamp(44px, 6vh, 64px) clamp(24px, 4vw, 56px); }
+.paso::before { content: ""; position: absolute; left: -5px; top: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--gris-osc); }
+.paso.actual::before { background: var(--acento); }
+.paso .eti { color: var(--gris); }
+.paso h3 { font-size: clamp(22px, 2.4vw, 34px); font-weight: 800; line-height: 1.15; margin-top: 8px; letter-spacing: -.01em; }
+.paso .empresa { font-size: clamp(16px, 1.4vw, 20px); color: var(--crema); margin-top: 4px; }
+.paso p, .paso li { color: var(--gris); font-size: clamp(15px, 1.2vw, 18px); max-width: 760px; }
+.paso p { margin-top: 12px; }
+.paso ul { margin-top: 12px; padding-left: 1.1em; }
+.paso li { margin-top: 4px; }
+.logro { display: inline-block; margin-top: 16px; font-weight: 800; color: var(--crema); border-left: 3px solid var(--acento); padding-left: 12px; font-size: clamp(15px, 1.3vw, 19px); }
+.erp { margin-top: 12px; font-size: 13px; color: var(--gris); letter-spacing: .12em; text-transform: uppercase; font-weight: 600; }
+
+/* 06 Qué hago */
+.areas { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(32px, 4vw, 64px); margin-top: clamp(48px, 8vh, 90px); }
+.area .num { color: var(--acento); font-family: var(--display); font-size: 20px; }
+.area h3 { font-size: clamp(24px, 2.4vw, 36px); font-weight: 800; margin-top: 8px; letter-spacing: -.01em; line-height: 1.1; }
+.area p { color: var(--gris); margin-top: 12px; font-size: clamp(15px, 1.2vw, 18px); }
+.herr { margin-top: clamp(56px, 9vh, 100px); }
+.herr .eti { color: var(--gris); }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.chips span { border: 1px solid var(--linea); border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 600; }
+.chips .ia { border-color: var(--acento); }
+@media (max-width: 860px) { .areas { grid-template-columns: 1fr; } }
+
+/* 07 Formación */
+.form-rejilla { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(40px, 6vw, 100px); margin-top: clamp(48px, 8vh, 90px); }
+.lista { list-style: none; }
+.lista li { padding: 16px 0; border-top: 1px solid #d6d2c9; }
+.lista li:last-child { border-bottom: 1px solid #d6d2c9; }
+.lista b { display: block; font-size: clamp(17px, 1.5vw, 21px); line-height: 1.25; }
+.lista span { display: block; color: #5a5e62; font-size: 15px; margin-top: 2px; }
+.lista .dest b::after { content: " · cursando"; color: #a8410b; font-weight: 800; }
+.claro .eti { color: #5a5e62; }
+.carnes { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.carnes span { font-family: var(--display); font-size: clamp(34px, 4vw, 56px); line-height: 1; width: 1.7em; height: 1.7em; display: grid; place-items: center; border: 2px solid var(--negro); border-radius: 14px; }
+.carnes span.ancho { width: auto; padding: 0 .35em; }
+.cert { font-family: var(--display); font-size: clamp(26px, 2.6vw, 40px); line-height: 1.05; letter-spacing: -.02em; margin-top: 14px; border-left: 4px solid var(--acento); padding-left: 16px; }
+.nota-carnes { margin-top: 14px; color: #5a5e62; font-size: 15px; }
+@media (max-width: 860px) { .form-rejilla { grid-template-columns: 1fr; } }
+
+/* 08 Cierre */
+.cierre { text-align: left; }
+.hablamos { font-size: clamp(22px, 2.4vw, 34px); font-weight: 800; margin-top: 30px; }
+.botones { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.boton { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 800; font-size: 17px; transition: opacity .2s; }
+.boton:hover { opacity: .85; }
+.boton.principal { background: var(--acento); color: var(--negro); }
+.boton.secundario { border: 1px solid var(--linea); color: var(--crema); }
+.pie { margin-top: clamp(60px, 10vh, 120px); color: var(--gris); font-size: 13px; }
+@media (max-width: 520px) { .boton { width: 100%; justify-content: center; } }
+</style>
+</head>
+<body>
+
+<div id="marco" aria-hidden="true">
+  <i class="esq e1"></i><i class="esq e2"></i><i class="esq e3"></i><i class="esq e4"></i>
+  <div class="m-tl">ADONIS GONZÁLEZ CAMBÓN</div>
+  <div class="m-tr"><span id="m-sec">01</span> / 08</div>
+  <div class="m-bl" id="m-pct">000%</div>
+  <div class="m-br"><i id="barra"></i></div>
+</div>
+
+<!-- 01 · Portada -->
+<header class="sec" data-sec="01">
+  <div class="envoltura portada">
+    <div>
+      <div class="eti acento r">ADONIS GONZÁLEZ CAMBÓN · ARTEIXO, A CORUÑA</div>
+      <h1 class="gigante" style="margin-top:18px">
+        <span class="r" style="display:block;--d:.05s">ADONIS</span>
+        <span class="r acento" style="display:block;--d:.15s">GONZÁLEZ.</span>
+      </h1>
+      <p class="frase r" style="--d:.3s">Compro mejor, muevo la mercancía a tiempo y recorto costes. <b style="color:var(--crema)">Ahora, también con inteligencia artificial.</b></p>
+      <p class="roles r" style="--d:.42s"><b>Compras, logística y transporte</b><span class="sep">·</span><b>Gestor de transporte certificado</b><span class="sep">·</span><b>Máster en IA, cursando</b></p>
+    </div>
+    <figure class="foto r" style="--d:.2s"><img src="img/adonis.jpg" alt="Adonis González Cambón" width="302" height="405"></figure>
+  </div>
+  <div class="bajar eti r" style="--d:.7s">DESLIZA <span>↓</span></div>
+</header>
+
+<!-- 02 · Cifras -->
+<section class="sec claro" data-sec="02">
+  <div class="envoltura">
+    <div class="eti r">EN CIFRAS</div>
+    <h2 class="grande r" style="margin-top:14px;--d:.08s">Once años<br>de oficio.</h2>
+    <div class="cifras">
+      <div class="cifra r"><b><span data-count="11">11</span></b><span>años en compras, logística y transporte</span></div>
+      <div class="cifra r" style="--d:.08s"><b>+<span data-count="2000" data-mil>2.000</span>&nbsp;<small>€</small></b><span>de ahorro al mes en gastos fijos</span></div>
+      <div class="cifra r" style="--d:.16s"><b><span data-count="40">40</span></b><span>vehículos de flota gestionados</span></div>
+      <div class="cifra r" style="--d:.24s"><b>ES·EU</b><span>proveedores y subcontratas en España y Europa</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · Máster -->
+<section class="sec" data-sec="03">
+  <div class="envoltura">
+    <div class="eti acento r">MÁSTER EN IA APLICADA Y OPTIMIZACIÓN DE PROCESOS · VISUAL BUSINESS SCHOOL</div>
+    <h2 class="grande" style="margin-top:18px">
+      <span class="r" style="display:block">IA aplicada</span>
+      <span class="r acento" style="display:block;--d:.12s">a la logística.</span>
+    </h2>
+    <p class="frase r" style="--d:.25s">Estoy cursando el máster para aprender a aplicar la inteligencia artificial y optimizar procesos en mi terreno: compras, logística y transporte.</p>
+    <div class="chips r" style="--d:.35s;margin-top:32px">
+      <span class="ia">ChatGPT</span><span class="ia">Claude</span><span class="ia">Gemini</span><span class="ia">Perplexity</span>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · Frase -->
+<section class="sec pin" id="frase" data-sec="04">
+  <div class="pegado">
+    <div class="fp fp1"><div class="gigante">SI UN COSTE<br>SOBRA,</div></div>
+    <div class="fp fp2"><div class="gigante">LO<br>RECORTO.</div></div>
+  </div>
+</section>
+
+<!-- 05 · Recorrido -->
+<section class="sec" data-sec="05">
+  <div class="envoltura">
+    <div class="eti acento r">MI RECORRIDO</div>
+    <h2 class="grande" style="margin-top:18px">
+      <span class="r" style="display:block">DEL MUELLE</span>
+      <span class="r acento" style="display:block;--d:.12s">A LA OFICINA.</span>
+    </h2>
+    <ol class="tiempo">
+      <li class="paso actual r">
+        <div class="eti">2026</div>
+        <h3>Técnico de logística y planificación de transporte</h3>
+        <div class="empresa">Estrella Galicia</div>
+        <p>Planificación de transportes, negociación de servicios logísticos y resolución de incidencias con transportistas, fábricas y almacenes propios.</p>
+      </li>
+      <li class="paso r">
+        <div class="eti">2025</div>
+        <h3>Prácticas en el departamento de logística</h3>
+        <div class="empresa">Estrella Galicia · oficinas de Hijos de Rivera, A Coruña</div>
+        <p>Planificación de transportes, trato con las empresas de transporte e incidencias de facturación.</p>
+        <div class="erp">ERP · SAP</div>
+      </li>
+      <li class="paso r">
+        <div class="eti">2019 – 2025</div>
+        <h3>Técnico de compras de material eléctrico</h3>
+        <div class="empresa">Nordés Ancín</div>
+        <ul>
+          <li>Búsqueda de material eléctrico y subcontratas para montaje de cuadros en taller y obras de retail y hoteles, en España y Europa.</li>
+          <li>Negociación de precios, calidades, formas de pago e incoterms.</li>
+          <li>Gestión de envíos: mensajería urgente, carrozados, grupajes, tráileres, transporte dedicado y aéreo.</li>
+          <li>Alquiler y compra de maquinaria, medios de elevación, andamios, equipos y EPI.</li>
+        </ul>
+        <span class="logro">Propuesta de gran reducción de gastos fijos tras la COVID-19.</span>
+        <div class="erp">ERP · Microsoft Navision</div>
+      </li>
+      <li class="paso r">
+        <div class="eti">2015 – 2019</div>
+        <h3>Responsable de compras y flota del grupo</h3>
+        <div class="empresa">Ain Active</div>
+        <ul>
+          <li>Compras para centrales hidroeléctricas y parques eólicos: precios, calidades, pagos e incoterms.</li>
+          <li>Gestión de envíos y mensajerías; alquiler y compra de maquinaria y medios auxiliares.</li>
+          <li>Gestión integral de una flota de 40 vehículos: rentings y talleres.</li>
+          <li>Stock de herramientas, EPI y equipos; control de gastos de la empresa.</li>
+        </ul>
+        <span class="logro">Más de 2.000 € de ahorro al mes en rentings, impresoras y telefonía.</span>
+      </li>
+      <li class="paso r">
+        <div class="eti">2008 – 2015</div>
+        <h3>Administración y venta en estaciones de servicio</h3>
+        <div class="empresa">Campsared · delegación de Repsol, A Coruña</div>
+        <p>Prácticas de administración (RR. HH. y gestión de estaciones, 2014) y cajero-vendedor experto en venta activa y cruzada.</p>
+      </li>
+      <li class="paso r">
+        <div class="eti">2007 – 2008</div>
+        <h3>Operario de logística, mozo de almacén y ayudante de estibador en puerto</h3>
+        <div class="empresa">Inditex, Inosa, TMGA, Pérez Torres</div>
+        <p>Carga, descarga y estiba en muelles, buques, camiones y almacenes. Donde empezó todo: conozco la logística desde el suelo.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 06 · Qué hago -->
+<section class="sec" data-sec="06" style="background:var(--negro-2)">
+  <div class="envoltura">
+    <div class="eti acento r">LO QUE APORTO</div>
+    <h2 class="grande r" style="margin-top:18px;--d:.08s">Tres cosas<br>que hago bien.</h2>
+    <div class="areas">
+      <div class="area r">
+        <div class="num">01</div>
+        <h3>Compras</h3>
+        <p>Busco proveedores, negocio precio, plazo, calidad y forma de pago, y alquilo medios auxiliares. Soy tenaz con los seguimientos.</p>
+      </div>
+      <div class="area r" style="--d:.1s">
+        <div class="num">02</div>
+        <h3>Transporte</h3>
+        <p>Planifico transportes y envíos de cualquier tipo, hablo con los transportistas y resuelvo incidencias y facturación. Tengo el certificado de competencia profesional para el transporte por carretera.</p>
+      </div>
+      <div class="area r" style="--d:.2s">
+        <div class="num">03</div>
+        <h3>Costes y flota</h3>
+        <p>Gestiono flotas y rentings, y reviso gastos fijos hasta encontrar dónde ahorrar.</p>
+      </div>
+    </div>
+    <div class="herr r">
+      <div class="eti">HERRAMIENTAS</div>
+      <div class="chips">
+        <span>SAP</span><span>Microsoft Navision</span><span>Excel avanzado</span><span>TMS</span>
+        <span>Albaranes y facturación</span><span>Medios de pago</span><span>Atención al cliente</span><span>Gestión aduanera</span><span>Inglés empresarial</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 · Formación -->
+<section class="sec claro" data-sec="07">
+  <div class="envoltura">
+    <div class="eti r">FORMACIÓN</div>
+    <h2 class="grande r" style="margin-top:14px;--d:.08s">Sigo<br>aprendiendo.</h2>
+    <div class="form-rejilla">
+      <div class="r">
+        <ul class="lista">
+          <li class="dest"><b>Máster en IA Aplicada y Optimización de Procesos</b><span>Visual Business School</span></li>
+          <li class="dest"><b>CS Comercio Internacional</b><span>IES As Mercedes · me quedan 4 módulos</span></li>
+          <li><b>Técnico Superior en Transporte y Logística</b><span>CIFP As Mercedes · 2026</span></li>
+          <li><b>CS Administración y Finanzas</b><span>IES de Sabón</span></li>
+          <li><b>Ciencias Empresariales</b><span>Universidade da Coruña · sin finalizar</span></li>
+          <li><b>Bachillerato de Ciencias Sociales</b><span>IES Manuel Murguía</span></li>
+        </ul>
+        <div class="eti" style="margin-top:40px">CURSOS</div>
+        <ul class="lista" style="margin-top:12px">
+          <li><b>Inglés empresarial</b><span>English For You · 2023–2025 · Coworking 15142 · 2019–2023</span></li>
+          <li><b>Habilidades de negociación</b><span>Quick Up · 2024</span></li>
+          <li><b>Gestión aduanera</b><span>Cámara de Comercio · 2023</span></li>
+          <li><b>Excel avanzado</b><span>Lidera Knowledge · 2022</span></li>
+        </ul>
+      </div>
+      <div class="r" style="--d:.12s">
+        <div class="eti">CERTIFICADO PROFESIONAL</div>
+        <p class="cert">Competencia profesional para el transporte por carretera</p>
+        <p class="nota-carnes">Viajeros y mercancías · reconocido por la Xunta de Galicia · 2026. Habilita para ejercer como gestor de transporte.</p>
+        <div class="eti" style="margin-top:44px">CARNÉS DE CONDUCIR</div>
+        <div class="carnes"><span>B</span><span>C</span><span>D</span><span class="ancho">BTP</span></div>
+        <p class="nota-carnes">Disponibilidad para viajar y vehículo propio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cierre -->
+<footer class="sec" data-sec="08">
+  <div class="envoltura cierre">
+    <h2 class="grande r">Adonis<br>González<br>Cambón<span class="acento">.</span></h2>
+    <p class="roles r" style="--d:.12s"><b>Compras, logística y transporte</b><span class="sep">·</span><b>Gestor de transporte certificado</b><span class="sep">·</span><b>Máster en IA, cursando</b></p>
+    <p class="hablamos r" style="--d:.24s">¿Hablamos?</p>
+    <div class="botones r" style="--d:.34s">
+      <a class="boton principal" href="mailto:a.g.cambon@gmail.com">Escríbeme</a>
+    </div>
+    <p class="pie">a.g.cambon@gmail.com · Arteixo, A Coruña</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reducir = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Entradas al hacer scroll
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .15 });
+  document.querySelectorAll('.r').forEach(el => io.observe(el));
+
+  // Contadores
+  const fmt = (n, mil) => mil ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : String(n);
+  const cuenta = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, fin = +el.dataset.count, mil = 'mil' in el.dataset;
+    cuenta.unobserve(el);
+    if (reducir) { el.textContent = fmt(fin, mil); return; }
+    const t0 = performance.now(), dur = 1400;
+    const paso = t => {
+      const p = Math.min((t - t0) / dur, 1), v = Math.round(fin * (1 - Math.pow(1 - p, 3)));
+      el.textContent = fmt(v, mil);
+      if (p < 1) requestAnimationFrame(paso);
+    };
+    requestAnimationFrame(paso);
+  }), { threshold: .5 });
+  document.querySelectorAll('[data-count]').forEach(el => cuenta.observe(el));
+
+  // Marco: sección, porcentaje y barra
+  const secs = [...document.querySelectorAll('[data-sec]')];
+  const mSec = document.getElementById('m-sec'), mPct = document.getElementById('m-pct'), barra = document.getElementById('barra');
+  const frase = document.getElementById('frase'), fp2 = frase.querySelector('.fp2');
+  const tick = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const p = max > 0 ? scrollY / max : 0;
+    barra.style.transform = `scaleX(${p})`;
+    mPct.textContent = String(Math.round(p * 100)).padStart(3, '0') + '%';
+    const mitad = innerHeight / 2;
+    for (const s of secs) { const r = s.getBoundingClientRect(); if (r.top <= mitad && r.bottom > mitad) { mSec.textContent = s.dataset.sec; break; } }
+    // Segunda mitad de la frase: corte seco
+    const r = frase.getBoundingClientRect(), recorrido = frase.offsetHeight - innerHeight;
+    const q = Math.min(Math.max(-r.top / recorrido, 0), 1);
+    fp2.style.visibility = q > .45 ? 'visible' : 'hidden';
+  };
+  addEventListener('scroll', () => requestAnimationFrame(tick), { passive: true });
+  addEventListener('resize', tick);
+  tick();
+})();
+</script>
+</body>
+</html>
