@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formación Adonis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE sobria, la del CV web
+   IDEA una línea de tiempo recta que avanza sola: a la derecha entran y salen las etapas y los hitos
+   PICTURE la línea vertical con el año en marcha y la tarjeta de la etapa actual
+   COLOUR negro #0c0d0e, crema #f0eee9, azul #3d8bff como único color fuerte
+   TYPE Archivo Black + Montserrat
+   LAYOUT línea a la izquierda, escena a la derecha; igual en móvil, con la línea más estrecha */
+:root{color-scheme:dark;--bg:#0c0d0e;--p:#141618;--ln:#2c3034;--ink:#f0eee9;--gr:#b9bcbf;--go:#5d6266;--az:#3d8bff;--disp:"Archivo Black","Arial Black",sans-serif}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);height:100%}
+body{font:16px/1.5 Montserrat,system-ui,sans-serif;overflow:clip;padding:clamp(20px,4vw,48px) max(16px,5vw) 14px;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;min-height:100svh;height:100svh}
+.cab{display:flex;gap:12px;align-items:center;justify-content:space-between}
+h1{font-family:var(--disp);font-weight:400;font-size:clamp(32px,5vw,64px);line-height:1;letter-spacing:-.02em}
+h1 span{color:var(--az)}
+.ctl{display:flex;gap:10px}
+button{white-space:nowrap;font:800 15px Montserrat,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ln);background:transparent;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--gr)}
+button:focus-visible{outline:2px solid var(--az);outline-offset:3px}
+#ini{background:var(--az);border-color:var(--az);color:var(--bg)}
+.esc{display:grid;grid-template-columns:clamp(84px,14vw,170px) minmax(0,1fr);gap:clamp(16px,4vw,56px);margin-top:clamp(16px,3vh,40px);min-height:0}
+.linea{position:relative}
+.riel{position:absolute;left:12px;top:0;bottom:0;width:2px;background:var(--ln)}
+.hecho{position:absolute;left:12px;top:0;width:2px;background:var(--az);height:0}
+.tick{position:absolute;left:0;transform:translateY(-50%);display:flex;align-items:center;gap:10px;color:var(--go);font-size:13px;font-weight:600;transition:color .3s}
+.tick i{width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--go);margin-left:8px;transition:all .3s}
+.tick.ok{color:var(--gr)}
+.tick.on span{color:var(--ink)}
+.tick span{max-width:9.5em;line-height:1.2}
+.tick span{margin-left:6px}
+.tick.ok i{background:var(--az);border-color:var(--az)}
+.marca{position:absolute;left:0;transform:translateY(-50%);display:flex;align-items:center;gap:10px;pointer-events:none}
+.marca i{width:26px;height:26px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 6px rgba(61,139,255,.35)}
+.marca b{font-family:var(--disp);font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1;font-variant-numeric:tabular-nums;background:var(--bg);padding:2px 4px}
+.escena{position:relative;display:flex;flex-direction:column;justify-content:flex-start;padding-top:clamp(0px,6vh,60px);overflow:hidden}
+.bloque{transition:opacity .45s ease,transform .45s ease}
+.aj{transform-origin:left center}
+.bloque.fuera{opacity:0;transform:translateX(40px)}
+.anos{color:var(--az);font-weight:800;font-size:15px;letter-spacing:.02em}
+h2{font-family:var(--disp);font-weight:400;font-size:clamp(26px,3.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin-top:8px;text-wrap:balance}
+.emp{font-size:clamp(17px,1.6vw,21px);margin-top:8px}
+.pts{margin-top:14px;padding-left:1.1em;color:var(--gr);max-width:640px}
+.pts li{margin-top:4px}
+.hitos{list-style:none;margin-top:24px;display:grid;gap:10px;max-width:640px}
+.hitos li{border-left:3px solid var(--az);padding:8px 0 8px 14px;background:linear-gradient(90deg,#141a24,transparent);font-weight:600;display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:10px;animation:entra .5s ease both}
+.hitos li b{color:var(--az);font-variant-numeric:tabular-nums}
+@keyframes entra{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
+.prog{height:3px;background:var(--ln);margin-top:16px;border-radius:2px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--az)}
+.nota{color:var(--go);font-size:13px;margin-top:10px}
+@media(max-width:600px),(max-height:480px){body{padding:14px 16px 10px}
+h1{font-size:24px;white-space:nowrap}
+.ctl{gap:8px}
+button{padding:0 12px;font-size:13px;min-height:38px;white-space:nowrap}
+.esc{grid-template-columns:64px minmax(0,1fr);gap:14px;margin-top:14px}
+.riel,.hecho{left:7px}
+.tick{gap:8px}
+.tick i{margin-left:3px}
+.marca{gap:6px}
+.marca i{width:16px;height:16px;box-shadow:0 0 0 4px rgba(61,139,255,.35)}
+.marca b{font-size:17px;padding:2px 2px}
+.anos{font-size:13px}
+h2{font-size:clamp(21px,6.2vw,26px);margin-top:4px}
+.emp{font-size:15px;margin-top:4px}
+.pts{font-size:14px;margin-top:8px}
+.pts li{margin-top:2px}
+.hitos{margin-top:12px;gap:8px}
+.hitos li{font-size:14px;padding:6px 0 6px 10px;grid-template-columns:3em minmax(0,1fr);gap:6px}
+.nota{display:none}
+.escena{padding-top:8px}}
+@media(max-width:600px) and (max-height:700px){h2{font-size:20px}.emp{font-size:14px}.pts,.hitos li{font-size:13px}.hitos{margin-top:8px}}
+@media(max-width:440px){.t{display:none}button{width:40px;height:40px;min-height:40px;padding:0;font-size:16px}}
+
+@media(prefers-reduced-motion:reduce){.bloque,.hitos li{transition:none;animation:none}}
+.embed body{padding-top:12px}
+.embed .cab{justify-content:flex-end}
+.embed h1{display:none}
+.embed .nota{display:none}
+</style>
+</head>
+<body>
+<div class="cab">
+  <h1>Mi formación<span>.</span></h1>
+  <div class="ctl"><button id="ini" type="button" aria-label="Inicio">↺<span class="t"> Inicio</span></button><button id="stop" type="button" aria-label="Stop">■<span class="t"> Stop</span></button></div>
+</div>
+<div class="esc">
+  <div class="linea" id="linea"><div class="riel"></div><div class="hecho" id="hecho"></div><div id="ticks"></div><div class="marca" id="marca"><i></i></div></div>
+  <div class="escena"><div class="bloque" id="bloque"></div></div>
+</div>
+<div class="prog"><i id="barra"></i></div>
+<p class="nota">Se reproduce sola y vuelve a empezar.</p>
+
+<script>
+{
+const EMB=location.hash==='#embed';if(EMB)document.documentElement.classList.add('embed');
+const CH=[
+ {dur:2.2,lab:'Base',anos:'Primeros estudios',puesto:'Formación como administrativo',emp:'',pts:['Bachillerato de Ciencias Sociales · IES Manuel Murguía.','Ciencias Empresariales · Universidade da Coruña (sin finalizar).','Técnico Superior en Administración y Finanzas · IES de Sabón.']},
+ {dur:2,lab:'2019',anos:'2019 – 2023',puesto:'Idiomas y herramientas',emp:'Coworking 15142 · Lidera Knowledge',pts:[]},
+ {dur:3.2,lab:'2023',anos:'2023 – 2025',puesto:'Aduanas, negociación, inglés e IA',emp:'Cámara de Comercio · English For You · Quick Up · Escuela de Negocios Excel & Finanzas',pts:[]},
+ {dur:2.2,lab:'2025',anos:'Título en 2026',puesto:'Técnico Superior en Transporte y Logística',emp:'CIFP As Mercedes',pts:[]},
+ {dur:1.3,lab:'2026',anos:'En curso',puesto:'Técnico Superior en Comercio Internacional',emp:'CIFP As Mercedes',pts:['Cursando las últimas asignaturas del ciclo.']},
+ {dur:1.6,lab:'Hoy',anos:'Desde 2026',puesto:'Máster en IA Aplicada y Optimización de Procesos',emp:'Visual Business School',pts:['Objetivo: aplicar la IA y optimizar procesos en compras, logística y transporte.','Siempre con la privacidad de los datos por delante.']}
+];
+// Hitos: [etapa, momento dentro de la etapa (0-1), etiqueta, texto]
+const EV=[
+ [1,.15,'2019','Inglés empresarial · Coworking 15142'],
+ [1,.5,'2022','Excel avanzado · Lidera Knowledge'],
+ [2,.08,'2023','Gestión aduanera · Cámara de Comercio'],
+ [2,.3,'2023','Inglés empresarial · English For You'],
+ [2,.52,'2024','Habilidades de negociación · Quick Up'],
+ [2,.74,'2025','Excel e IA · Escuela de Negocios Excel & Finanzas'],
+ [3,.06,'2025','Prácticas en logística · Estrella Galicia'],
+ [3,.32,'2026','Título obtenido'],
+ [3,.58,'2026','Certificado de competencia profesional para el transporte por carretera, mercancías y viajeros · Xunta de Galicia'],
+ [5,.15,'2026','Eje 0: módulo de iniciación del máster']
+];
+const SPEED=.42,PAUSA_FIN=1.2;
+const T=CH.reduce((a,c)=>a+c.dur,0);
+const $=id=>document.getElementById(id);
+const N=CH.length;
+const pos=v=>v/N*100;
+const startOf=i=>CH.slice(0,i).reduce((a,c)=>a+c.dur,0);
+const chAt=t=>{let a=0;for(let i=0;i<CH.length;i++){if(t<a+CH[i].dur||i===CH.length-1)return{i,f:Math.min(1,Math.max(0,(t-a)/CH[i].dur))};a+=CH[i].dur}};
+const yearAt=t=>{const {i,f}=chAt(t);return i+f};
+const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+$('ticks').innerHTML=CH.map((c,i)=>`<div class="tick" id="k${i}" style="top:${pos(i)}%"><i></i><span>${c.lab}</span></div>`).join('');
+
+let s=0,playing=false,loop=true,last=0,finT=0,cur=-1,shown=0,cambiando=false,raf=0,tmo=0;
+const blq=$('bloque');
+function pinta(i,y){
+ const c=CH[i];
+ blq.innerHTML=`<div class="aj"><div class="anos">${c.anos}</div><h2>${esc(c.puesto)}</h2>${c.emp?`<div class="emp">${esc(c.emp)}</div>`:''}${c.pts.length?`<ul class="pts">${c.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}<ul class="hitos" id="hitos"></ul></div>`;
+ encaja();setTimeout(encaja,60);
+ shown=0;
+}
+function hitos(i,v){
+ const f=v-i,lista=EV.filter(e=>e[0]===i&&e[1]<=f+1e-6),ul=$('hitos');
+ if(!ul)return;
+ const max=innerWidth<=600?2:4;
+ while(shown<lista.length){const e=lista[shown++],li=document.createElement('li');li.innerHTML=`<b>${e[2]}</b><span>${esc(e[3])}</span>`;ul.appendChild(li);while(ul.children.length>max)ul.firstElementChild.remove();encaja()}
+}
+function encaja(){
+ const aj=blq.querySelector('.aj'),e=blq.parentElement;if(!aj)return;
+ aj.style.transform='';aj.style.width='';
+ const H=e.clientHeight;let k=1;
+ for(let n=0;n<12;n++){const sh=aj.scrollHeight;if(sh*k<=H||k<=.55)break;
+  k=Math.max(.55,Math.min(k-.03,H/sh));aj.style.transform=`scale(${k})`;aj.style.width=(100/k)+'%'}
+}
+addEventListener('resize',()=>encaja());
+document.fonts&&document.fonts.ready.then(()=>encaja());
+function render(){
+ const y=yearAt(s),{i}=chAt(s);
+ $('marca').style.top=pos(y)+'%';$('hecho').style.height=pos(y)+'%';
+ 
+ CH.forEach((c,k)=>{const e=$('k'+k);e.classList.toggle('ok',y>=k-1e-6);e.classList.toggle('on',k===i)});
+ $('barra').style.width=(s/T*100)+'%';
+ if(i!==cur&&!cambiando){
+  if(cur<0){cur=i;pinta(i,y);hitos(i,y);return}
+  cambiando=true;blq.classList.add('fuera');
+  tmo=setTimeout(()=>{cur=chAt(s).i;pinta(cur,yearAt(s));hitos(cur,yearAt(s));blq.classList.remove('fuera');cambiando=false},450);
+ }else if(!cambiando)hitos(i,y);
+}
+function tick(ts){
+ if(!playing)return;
+ raf=0;const dt=Math.max(0,Math.min(.1,(ts-last)/1000));last=ts;
+ if(s<T){s=Math.min(T,s+dt*SPEED);if(s>=T)finT=0}
+ else{finT+=dt;if(finT>=PAUSA_FIN){if(loop){reinicia();}else{playing=false;return}}}
+ render();raf=requestAnimationFrame(tick);
+}
+function reinicia(){clearTimeout(tmo);s=0;cur=-1;cambiando=false;blq.classList.remove('fuera');render()}
+function play(){if(playing)return;playing=true;loop=true;last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)}
+setInterval(()=>{if(loop&&playing&&!raf){last=performance.now();raf=requestAnimationFrame(tick)}},1000);
+$('ini').addEventListener('click',()=>{reinicia();play()});
+const bs=$('stop');
+function etiquetaStop(){const p=playing;bs.innerHTML=p?'■<span class="t"> Stop</span>':'▶<span class="t"> Seguir</span>';bs.setAttribute('aria-label',p?'Stop':'Seguir')}
+bs.addEventListener('click',()=>{if(playing){playing=false;loop=false;cancelAnimationFrame(raf);raf=0}else{if(s>=T)reinicia();play()}etiquetaStop()});
+$('ini').addEventListener('click',()=>etiquetaStop());
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){s=T-.01;render()}
+else if(EMB){render();let visto=false;const ioE=new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!visto){visto=true;reinicia();play();etiquetaStop()}},{threshold:.4});ioE.observe(document.body)}
+else{render();play()}
+}
+</script>
+</body>
+</html>
