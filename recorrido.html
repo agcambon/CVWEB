@@ -14,7 +14,7 @@
    COLOUR negro #0c0d0e, crema #f0eee9, azul #3d8bff como único color fuerte
    TYPE Archivo Black + Montserrat
    LAYOUT línea a la izquierda, escena a la derecha; igual en móvil, con la línea más estrecha */
-:root{color-scheme:dark;--bg:#0c0d0e;--p:#141618;--ln:#2c3034;--ink:#f0eee9;--gr:#b9bcbf;--go:#5d6266;--az:#3d8bff;--disp:"Archivo Black","Arial Black",sans-serif}
+:root{color-scheme:dark;--bg:#0c0d0e;--p:#141618;--ln:#2c3034;--ink:#f0eee9;--gr:#b9bcbf;--go:#8a8f94;--az:#3d8bff;--disp:"Archivo Black","Arial Black",sans-serif}
 *{box-sizing:border-box;min-width:0;margin:0;padding:0}
 html,body{background:var(--bg);color:var(--ink);height:100%}
 body{font:16px/1.5 Montserrat,system-ui,sans-serif;overflow:clip;padding:clamp(20px,4vw,48px) max(16px,5vw) 14px;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;min-height:100svh;height:100svh}
@@ -86,7 +86,7 @@ h2{font-size:clamp(21px,6.2vw,26px);margin-top:4px}
 <body>
 <div class="cab">
   <h1>Mi recorrido<span>.</span></h1>
-  <div class="ctl"><button id="ini" type="button" aria-label="Inicio">↺<span class="t"> Inicio</span></button><button id="stop" type="button" aria-label="Stop">■<span class="t"> Stop</span></button></div>
+  <div class="ctl"><button id="ini" type="button" aria-label="Ver de nuevo">↺<span class="t"> Ver de nuevo</span></button><button id="stop" type="button" aria-label="Stop">■<span class="t"> Stop</span></button></div>
 </div>
 <div class="esc">
   <div class="linea" id="linea"><div class="riel"></div><div class="hecho" id="hecho"></div><div id="ticks"></div><div class="marca" id="marca"><i></i><b id="anoM">2007</b></div></div>
@@ -102,9 +102,9 @@ const CH=[
  {y0:2007,y1:2008.5,dur:2,lab:'2007',anos:'2007 – 2008',puesto:'Operario de logística, mozo de almacén y ayudante de estibador',emp:'Inditex · Inosa · TMGA · Pérez Torres',pts:['Carga, descarga y estiba en muelles, buques, camiones y almacenes.','Paletizado, clasificación de producto y gestión de almacén.']},
  {y0:2008.5,y1:2015,dur:2,lab:'2008',anos:'2008 – 2015',puesto:'Cajero-vendedor en estaciones de servicio',emp:'Campsared · delegación de Repsol, A Coruña',pts:['Venta activa y cruzada.']},
  {y0:2015,y1:2019,dur:4.5,lab:'2015',anos:'2015 – 2019',puesto:'Responsable de compras y flota del grupo',emp:'Ain Active',pts:['Compras para centrales hidroeléctricas y parques eólicos.','Gestión integral de la flota: rentings y talleres.','Envíos, maquinaria y medios auxiliares.']},
- {y0:2019,y1:2025,dur:3.5,lab:'2019',anos:'2019 – 2025',puesto:'Técnico de compras de material eléctrico',emp:'Nordés Ancín',pts:['Material eléctrico y subcontratas para obras en España y Europa.','Negociación de precios, calidades, formas de pago e incoterms.']},
- {y0:2025,y1:2026.75,dur:2.6,lab:'2025',anos:'2025 – 2026',puesto:'Logística y planificación de transporte',emp:'Estrella Galicia',pts:['Planificación de transportes y resolución de incidencias con transportistas, fábricas y almacenes.','ERP: SAP.']},
- {y0:2026.75,y1:2026.95,dur:1.8,lab:'Hoy',anos:'Hoy',puesto:'Disponible para compras o logística',emp:'Arteixo · A Coruña · Costa da Morte',pts:['Cursando el Máster en IA Aplicada y Optimización de Procesos.','Certificado de competencia profesional para el transporte (mercancías y viajeros). Carnés B, C y D.']}
+ {y0:2019,y1:2025.67,dur:3.5,lab:'2019',anos:'2019 – 2025',puesto:'Técnico de compras de material eléctrico',emp:'Nordés Ancín',pts:['Material eléctrico y subcontratas para obras en España y Europa.','Negociación de precios, calidades, formas de pago e incoterms.']},
+ {y0:2025.67,y1:2026.75,dur:2.6,lab:'2025',anos:'2025 – 2026',puesto:'Prácticas en logística y planificación de transporte',emp:'Estrella Galicia',pts:['Planificación de transportes y resolución de incidencias con transportistas, fábricas y almacenes.','SAP y Oracle OTM (TMS).']},
+ {y0:2026.75,y1:2026.95,dur:1.8,lab:'Hoy',anos:'Hoy',puesto:'Disponible: compras, logística, transporte y flotas',emp:'Arteixo · A Coruña · Disponibilidad inmediata',pts:['Cursando el Máster en IA Aplicada y Optimización de Procesos.','Certificado de competencia profesional para el transporte (mercancías y viajeros). Carnés B, C y D.']}
 ];
 const EV=[
  [2007.1,'2007','Donde empezó todo: muelle, puerto y almacén'],
@@ -115,9 +115,9 @@ const EV=[
  [2017.4,'€','Más de 2.000 € al mes de ahorro en gastos fijos'],
  [2019.4,'2019','Casi 6 años con Microsoft Navision'],
  [2020.9,'2020','Plan de reducción de gastos fijos tras la COVID‑19, aplicado'],
- [2025.5,'2025','Prácticas en el departamento de logística'],
+ [2025.68,'Sep 2025','Prácticas en logística (1/9 – 10/12)'],
  [2026.05,'2026','Título de Transporte y Logística y certificado de competencia profesional'],
- [2026.4,'2026','Contratado tras la buena experiencia en prácticas']
+ [2026.5,'Jun 2026','Contratado tras las prácticas (30/6 – 30/9)']
 ];
 const SPEED=.42,PAUSA_FIN=1.2,Y0=2007,Y1=2027;
 const T=CH.reduce((a,c)=>a+c.dur,0);
@@ -133,7 +133,7 @@ $('ticks').innerHTML=CH.map((c,i)=>`<div class="tick" id="k${i}" style="top:${po
 let s=0,playing=false,loop=true,last=0,finT=0,cur=-1,shown=0,cambiando=false,raf=0,tmo=0;
 const blq=$('bloque');
 function pinta(i,y){
- const c=CH[i],puesto=(i===4&&y>=2026.4)?'Técnico de logística y planificación de transporte':c.puesto;
+ const c=CH[i],puesto=(i===4&&y>=2026.5)?'Técnico de logística y planificación de transporte':c.puesto;
  blq.innerHTML=`<div class="aj"><div class="anos">${c.anos}</div><h2>${esc(puesto)}</h2><div class="emp">${esc(c.emp)}</div><ul class="pts">${c.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><ul class="hitos" id="hitos"></ul></div>`;
  encaja();setTimeout(encaja,60);
  shown=0;

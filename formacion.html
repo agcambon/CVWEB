@@ -14,7 +14,7 @@
    COLOUR negro #0c0d0e, crema #f0eee9, azul #3d8bff como único color fuerte
    TYPE Archivo Black + Montserrat
    LAYOUT línea a la izquierda, escena a la derecha; igual en móvil, con la línea más estrecha */
-:root{color-scheme:dark;--bg:#0c0d0e;--p:#141618;--ln:#2c3034;--ink:#f0eee9;--gr:#b9bcbf;--go:#5d6266;--az:#3d8bff;--disp:"Archivo Black","Arial Black",sans-serif}
+:root{color-scheme:dark;--bg:#0c0d0e;--p:#141618;--ln:#2c3034;--ink:#f0eee9;--gr:#b9bcbf;--go:#8a8f94;--az:#3d8bff;--disp:"Archivo Black","Arial Black",sans-serif}
 *{box-sizing:border-box;min-width:0;margin:0;padding:0}
 html,body{background:var(--bg);color:var(--ink);height:100%}
 body{font:16px/1.5 Montserrat,system-ui,sans-serif;overflow:clip;padding:clamp(20px,4vw,48px) max(16px,5vw) 14px;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;min-height:100svh;height:100svh}
@@ -89,7 +89,7 @@ h2{font-size:clamp(21px,6.2vw,26px);margin-top:4px}
 <body>
 <div class="cab">
   <h1>Mi formación<span>.</span></h1>
-  <div class="ctl"><button id="ini" type="button" aria-label="Inicio">↺<span class="t"> Inicio</span></button><button id="stop" type="button" aria-label="Stop">■<span class="t"> Stop</span></button></div>
+  <div class="ctl"><button id="ini" type="button" aria-label="Ver de nuevo">↺<span class="t"> Ver de nuevo</span></button><button id="stop" type="button" aria-label="Stop">■<span class="t"> Stop</span></button></div>
 </div>
 <div class="esc">
   <div class="linea" id="linea"><div class="riel"></div><div class="hecho" id="hecho"></div><div id="ticks"></div><div class="marca" id="marca"><i></i></div></div>
@@ -102,9 +102,9 @@ h2{font-size:clamp(21px,6.2vw,26px);margin-top:4px}
 {
 const EMB=location.hash==='#embed';if(EMB)document.documentElement.classList.add('embed');
 const CH=[
- {dur:2.2,lab:'Base',anos:'Primeros estudios',puesto:'Formación como administrativo',emp:'',pts:['Bachillerato de Ciencias Sociales · IES Manuel Murguía.','Ciencias Empresariales · Universidade da Coruña (sin finalizar).','Técnico Superior en Administración y Finanzas · IES de Sabón.']},
+ {dur:2.2,lab:'Base',anos:'Primeros estudios',puesto:'Administración, finanzas y empresa',emp:'',pts:['Bachillerato de Ciencias Sociales · IES Manuel Murguía.','Ciencias Empresariales · Universidade da Coruña (sin finalizar).','Técnico Superior en Administración y Finanzas · IES de Sabón.']},
  {dur:2,lab:'2019',anos:'2019 – 2023',puesto:'Idiomas y herramientas',emp:'Coworking 15142 · Lidera Knowledge',pts:[]},
- {dur:3.2,lab:'2023',anos:'2023 – 2025',puesto:'Aduanas, negociación, inglés e IA',emp:'Cámara de Comercio · English For You · Quick Up · Escuela de Negocios Excel & Finanzas',pts:[]},
+ {dur:3.2,lab:'2023',anos:'2023 – 2024',puesto:'Aduanas, negociación e inglés',emp:'Cámara de Comercio · English For You · Quick Up',pts:[]},
  {dur:2.2,lab:'2025',anos:'Título en 2026',puesto:'Técnico Superior en Transporte y Logística',emp:'CIFP As Mercedes',pts:[]},
  {dur:1.3,lab:'2026',anos:'En curso',puesto:'Técnico Superior en Comercio Internacional',emp:'CIFP As Mercedes',pts:['Cursando las últimas asignaturas del ciclo.']},
  {dur:1.6,lab:'Hoy',anos:'Desde 2026',puesto:'Máster en IA Aplicada y Optimización de Procesos',emp:'Visual Business School',pts:['Objetivo: aplicar la IA y optimizar procesos en compras, logística y transporte.','Siempre con la privacidad de los datos por delante.']}
@@ -116,7 +116,6 @@ const EV=[
  [2,.08,'2023','Gestión aduanera · Cámara de Comercio'],
  [2,.3,'2023','Inglés empresarial · English For You'],
  [2,.52,'2024','Habilidades de negociación · Quick Up'],
- [2,.74,'2025','Excel e IA · Escuela de Negocios Excel & Finanzas'],
  [3,.06,'2025','Prácticas en logística · Estrella Galicia'],
  [3,.32,'2026','Título obtenido'],
  [3,.58,'2026','Certificado de competencia profesional para el transporte por carretera, mercancías y viajeros · Xunta de Galicia'],
