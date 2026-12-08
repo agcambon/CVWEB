@@ -1,0 +1,35 @@
+# Nota de relevo · web-CV de Adonis
+
+**Fecha:** 8 de diciembre de 2026
+**Publicado:** versión 11 en https://claude.ai/artifact/R1Qn7xeyqyV2XCxEeQgfoG (el mismo enlace de LinkedIn).
+
+## Qué está publicado
+- `index-v11.html` como página.
+- `recorrido.html` (= recorrido-v3) y `formacion.html` (= formacion-v5).
+- `img/adonis.jpg`.
+- `CV_Adonis_Gonzalez_Cambon-v2.pdf`, que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`.
+- El PDF se genera desde `cv-pdf/cv-pdf-v2.html` (Playwright, A4, una página). El PDF antiguo sigue en la raíz, sin tocar.
+
+## Decisiones de Adonis (no cambiar sin preguntar)
+- **Disponibilidad:** «Incorporación inmediata». Busca puesto en compras, logística o gestión de transporte y flotas, en A Coruña.
+- **Portada:** el 11 (años) en la portada y ninguna fila de cifras debajo.
+- **IA:** solo ChatGPT, Claude, Gemini, Perplexity y Copilot.
+- **Homologación:** «Homologación como Gestor de Transporte».
+- **Sistemas e inglés:** Oracle OTM como TMS. Inglés B1–B2, sin certificar.
+- **Estrella Galicia:** prácticas del 01/09 al 10/12/2025 y contrato del 30/06 al 30/09/2026. En la web van solo los meses.
+- **Curso de Excel e IA (2025):** quitado de todas partes.
+- **Frases suyas que se mantienen:** «participé de forma destacada», «he vaciado máquinas en fábrica» e «impresoras, rentings».
+- **Colores:** azul #3d8bff como único acento y el punto final en el color contrario.
+
+## Notas de los revisores
+- **Árbitro:** 8, pasa (versión 11 y PDF v2).
+- **Técnico:** 8,4, pasa (versión 10).
+- **Auditor de datos:** 8,5, pasa (versión 10).
+- **Diseñador:** 7,5 en la versión 10. Sus cambios están aplicados, pero no se le ha vuelto a pasar.
+
+## Pendiente
+- **Diseñador:** pasar de nuevo la v11 si Adonis quiere.
+- **Fuentes:** alojarlas en el propio sitio en lugar de Google Fonts (privacidad). Sin decidir.
+- **Repositorio:** valorar ponerlo en privado. Es acción de Adonis.
+- **Red:** marceloviedo.com quedó añadido a la red del entorno "Default"; se puede quitar.
+- **Avisos programados de los ejes del máster:** Eje 2 el 28/12/2026, Eje 3 el 20/01/2027, Eje 4 el 11/02/2027, Eje 5 el 04/03/2027, Eje 6 el 07/04/2027, Eje 7 el 04/05/2027 y fin el 03/06/2027. En cada uno se añade el hito al array EV de la etapa del máster en una formacion-vN.html nueva, se publica y se avisa a Adonis.
