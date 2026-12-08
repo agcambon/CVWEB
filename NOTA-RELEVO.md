@@ -1,14 +1,24 @@
 # Nota de relevo · web-CV de Adonis
 
 **Fecha:** 8 de diciembre de 2026
-**Publicado:** versión 11 en https://claude.ai/artifact/R1Qn7xeyqyV2XCxEeQgfoG (el mismo enlace de LinkedIn).
+**Publicado (versión 12) en dos sitios, siempre a la vez:**
+- claude.ai: https://claude.ai/artifact/R1Qn7xeyqyV2XCxEeQgfoG (el enlace de LinkedIn)
+- Cloudflare Pages: https://adonis-gonzalez-cambon.pages.dev (proyecto `adonis-gonzalez-cambon`, cuenta de Adonis)
+
+## Cómo actualizar Cloudflare
+La clave guardada en el entorno no sirve para la subida de archivos de Pages (el proxy cambia la cabecera de la clave temporal de subida). Lo que funcionó, con permiso de Adonis:
+1. Crear un KV temporal y subir los archivos con curl.
+2. Desde el conector de Cloudflare (`execute`): pedir el upload-token, leer KV, hacer `/pages/assets/upload` y `upsert-hashes`, y crear el deployment con el manifest.
+3. Borrar el KV.
+
+Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto → Crear implementación). Pages redirige `/recorrido.html` a `/recorrido` y el `#embed` se conserva.
 
 ## Qué está publicado
-- `index-v11.html` como página.
+- `index-v12.html` como página (en Cloudflare, como `index.html`).
 - `recorrido.html` (= recorrido-v3) y `formacion.html` (= formacion-v5).
 - `img/adonis.jpg`.
-- `CV_Adonis_Gonzalez_Cambon-v2.pdf`, que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`.
-- El PDF se genera desde `cv-pdf/cv-pdf-v2.html` (Playwright, A4, una página). El PDF antiguo sigue en la raíz, sin tocar.
+- `CV_Adonis_Gonzalez_Cambon-v3.pdf`, que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
+- El PDF se genera desde `cv-pdf/cv-pdf-v3.html` (Playwright, A4, una página). El PDF antiguo sigue en la raíz, sin tocar.
 
 ## Decisiones de Adonis (no cambiar sin preguntar)
 - **Disponibilidad:** «Incorporación inmediata». Busca puesto en compras, logística o gestión de transporte y flotas, en A Coruña.
@@ -31,5 +41,6 @@
 - **Diseñador:** pasar de nuevo la v11 si Adonis quiere.
 - **Fuentes:** alojarlas en el propio sitio en lugar de Google Fonts (privacidad). Sin decidir.
 - **Repositorio:** valorar ponerlo en privado. Es acción de Adonis.
-- **Red:** marceloviedo.com quedó añadido a la red del entorno "Default"; se puede quitar.
-- **Avisos programados de los ejes del máster:** Eje 2 el 28/12/2026, Eje 3 el 20/01/2027, Eje 4 el 11/02/2027, Eje 5 el 04/03/2027, Eje 6 el 07/04/2027, Eje 7 el 04/05/2027 y fin el 03/06/2027. En cada uno se añade el hito al array EV de la etapa del máster en una formacion-vN.html nueva, se publica y se avisa a Adonis.
+- **Red:** marceloviedo.com quedó añadido a la red del entorno "Default" (se puede quitar). adonis-gonzalez-cambon.pages.dev también se añadió, para revisar la web.
+- **Dominio propio:** sin decidir. Si se compra, se conecta al proyecto de Pages.
+- **Avisos programados de los ejes del máster:** Eje 2 el 28/12/2026, Eje 3 el 20/01/2027, Eje 4 el 11/02/2027, Eje 5 el 04/03/2027, Eje 6 el 07/04/2027, Eje 7 el 04/05/2027 y fin el 03/06/2027. En cada uno se añade el hito al array EV de la etapa del máster en una formacion-vN.html nueva, se publica en los dos sitios y se avisa a Adonis.
