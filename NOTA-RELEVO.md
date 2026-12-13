@@ -51,3 +51,10 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 - `index-v13.html` con los cambios pedidos desde la sesión «Búsqueda Empleo» (todo menos Comercio Internacional). Árbitro: 8/10, PASA.
 - `CV_Adonis_Gonzalez_Cambon-v5.pdf` = el PDF v03 de esa sesión (el v4 = su v02, descartado). Se publicaría con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`.
 - Sin publicar todavía: falta el OK de Adonis. Al publicar, avisar a la sesión «Búsqueda Empleo».
+
+## v14 (13-12-2026), en preparación (sustituye a la v13, que no se llegó a publicar)
+- «Cursando máster en IA» en la portada; huecos más cortos en el móvil (portada→máster y formación→contacto).
+- «he vaciado máquinas de cajas de poliespán en fábrica».
+- Idiomas: Español y Gallego, bilingüe; Inglés B1–B2.
+- Sistema tipográfico del diseñador: Archivo Black solo para carteles; Montserrat 400/600/700; mayúsculas espaciadas solo en etiquetas de sección y en el sello.
+- El PDF v5 no incluye el gallego.
