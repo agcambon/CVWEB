@@ -1,7 +1,7 @@
 # Nota de relevo · web-CV de Adonis
 
 **Fecha:** 13 de diciembre de 2026
-**Publicado (versión 15 + PDF v7) en dos sitios, siempre a la vez:**
+**Publicado (versión 16 + PDF v8) en dos sitios, siempre a la vez:**
 - claude.ai: https://claude.ai/artifact/R1Qn7xeyqyV2XCxEeQgfoG (el enlace de LinkedIn)
 - Cloudflare Pages: https://adonis-gonzalez-cambon.pages.dev (proyecto `adonis-gonzalez-cambon`, cuenta de Adonis)
 
@@ -14,10 +14,10 @@ La clave guardada en el entorno no sirve para la subida de archivos de Pages (el
 Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto → Crear implementación). Pages redirige `/recorrido.html` a `/recorrido` y el `#embed` se conserva.
 
 ## Qué está publicado
-- `index-v15.html` como página (en Cloudflare, como `index.html`).
+- `index-v16.html` como página (en Cloudflare, como `index.html`).
 - `recorrido.html` (= recorrido-v3) y `formacion.html` (= formacion-v5).
 - `img/adonis.jpg`.
-- `CV_Adonis_Gonzalez_Cambon-v7.pdf` (= v06 de la sesión «Búsqueda Empleo»: gallego e inglés intermedio), que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
+- `CV_Adonis_Gonzalez_Cambon-v8.pdf` (= v07 de la sesión «Búsqueda Empleo»), que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
 - El PDF se genera desde `cv-pdf/cv-pdf-v3.html` (Playwright, A4, una página). El PDF antiguo sigue en la raíz, sin tocar.
 
 ## Decisiones de Adonis (no cambiar sin preguntar)
@@ -63,3 +63,6 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 - Inglés: «Intermedio · B1–B2» (sin «sin certificar»). Comercio Internacional: «los 4 últimos módulos» (confirmado por Adonis).
 - PDF v7 = v06 de «Búsqueda Empleo».
 - Decisión de Adonis: se quedan «Bilingüe» en Español y Gallego y «he vaciado máquinas de cajas de poliespán en fábrica». No volver a proponer cambiarlos.
+
+## v16 (13-12-2026), PUBLICADA en claude.ai y Cloudflare
+- Curso añadido: «Project Management · Lidera Knowledge · 2025». PDF v8 = v07 de «Búsqueda Empleo».
