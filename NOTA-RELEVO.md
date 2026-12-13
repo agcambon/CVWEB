@@ -1,7 +1,7 @@
 # Nota de relevo · web-CV de Adonis
 
-**Fecha:** 8 de diciembre de 2026
-**Publicado (versión 12) en dos sitios, siempre a la vez:**
+**Fecha:** 13 de diciembre de 2026
+**Publicado (versión 14 + PDF v6) en dos sitios, siempre a la vez:**
 - claude.ai: https://claude.ai/artifact/R1Qn7xeyqyV2XCxEeQgfoG (el enlace de LinkedIn)
 - Cloudflare Pages: https://adonis-gonzalez-cambon.pages.dev (proyecto `adonis-gonzalez-cambon`, cuenta de Adonis)
 
@@ -14,10 +14,10 @@ La clave guardada en el entorno no sirve para la subida de archivos de Pages (el
 Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto → Crear implementación). Pages redirige `/recorrido.html` a `/recorrido` y el `#embed` se conserva.
 
 ## Qué está publicado
-- `index-v12.html` como página (en Cloudflare, como `index.html`).
+- `index-v14.html` como página (en Cloudflare, como `index.html`).
 - `recorrido.html` (= recorrido-v3) y `formacion.html` (= formacion-v5).
 - `img/adonis.jpg`.
-- `CV_Adonis_Gonzalez_Cambon-v3.pdf`, que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
+- `CV_Adonis_Gonzalez_Cambon-v6.pdf` (= v05 de la sesión «Búsqueda Empleo», con gallego), que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
 - El PDF se genera desde `cv-pdf/cv-pdf-v3.html` (Playwright, A4, una página). El PDF antiguo sigue en la raíz, sin tocar.
 
 ## Decisiones de Adonis (no cambiar sin preguntar)
@@ -52,9 +52,10 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 - `CV_Adonis_Gonzalez_Cambon-v5.pdf` = el PDF v03 de esa sesión (el v4 = su v02, descartado). Se publicaría con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`.
 - Sin publicar todavía: falta el OK de Adonis. Al publicar, avisar a la sesión «Búsqueda Empleo».
 
-## v14 (13-12-2026), en preparación (sustituye a la v13, que no se llegó a publicar)
+## v14 (13-12-2026), PUBLICADA en claude.ai y Cloudflare (la v13 no se llegó a publicar). Árbitro 8/10 PASA; corregidos .cert small a 400 y pesos 800→700
 - «Cursando máster en IA» en la portada; huecos más cortos en el móvil (portada→máster y formación→contacto).
 - «he vaciado máquinas de cajas de poliespán en fábrica».
 - Idiomas: Español y Gallego, bilingüe; Inglés B1–B2.
 - Sistema tipográfico del diseñador: Archivo Black solo para carteles; Montserrat 400/600/700; mayúsculas espaciadas solo en etiquetas de sección y en el sello.
 - El PDF v5 no incluye el gallego.
+- Pendiente de decidir: la sesión «Búsqueda Empleo» dice que Comercio Internacional pasa a «cursando los 4 últimos módulos» (así está en el PDF v6). La web sigue con «4 módulos pendientes» hasta que Adonis lo confirme aquí.
