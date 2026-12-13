@@ -62,3 +62,4 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 ## v15 (13-12-2026), PUBLICADA en claude.ai y Cloudflare
 - Inglés: «Intermedio · B1–B2» (sin «sin certificar»). Comercio Internacional: «los 4 últimos módulos» (confirmado por Adonis).
 - PDF v7 = v06 de «Búsqueda Empleo».
+- Decisión de Adonis: se quedan «Bilingüe» en Español y Gallego y «he vaciado máquinas de cajas de poliespán en fábrica». No volver a proponer cambiarlos.
