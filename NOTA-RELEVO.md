@@ -22,7 +22,8 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 
 ## Decisiones de Adonis (no cambiar sin preguntar)
 - **Disponibilidad:** «Incorporación inmediata». Busca puesto en compras, logística o gestión de transporte y flotas, en A Coruña.
-- **Portada:** el 11 (años) en la portada y ninguna fila de cifras debajo.
+- **Portada (desde v13, 13-12-2026):** dos cifras, el 11 (años) y +2.000 € al mes de ahorro, y el teléfono visible. Oficio: «Compras · Aprovisionamiento · Logística · Transporte».
+- **Comercio Internacional:** en la web se queda «4 módulos pendientes» (decisión de Adonis). El PDF v4, hecho en la sesión «Búsqueda Empleo», dice «último módulo en el curso 2027-28»: pendiente de alinear.
 - **IA:** solo ChatGPT, Claude, Gemini, Perplexity y Copilot.
 - **Homologación:** «Homologación como Gestor de Transporte».
 - **Sistemas e inglés:** Oracle OTM como TMS. Inglés B1–B2, sin certificar.
@@ -44,3 +45,9 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 - **Red:** marceloviedo.com quedó añadido a la red del entorno "Default" (se puede quitar). adonis-gonzalez-cambon.pages.dev también se añadió, para revisar la web.
 - **Dominio propio:** sin decidir. Si se compra, se conecta al proyecto de Pages.
 - **Avisos programados de los ejes del máster:** Eje 2 el 28/12/2026, Eje 3 el 20/01/2027, Eje 4 el 11/02/2027, Eje 5 el 04/03/2027, Eje 6 el 07/04/2027, Eje 7 el 04/05/2027 y fin el 03/06/2027. En cada uno se añade el hito al array EV de la etapa del máster en una formacion-vN.html nueva, se publica en los dos sitios y se avisa a Adonis.
+
+
+## v13 (13-12-2026), en preparación
+- `index-v13.html` con los cambios pedidos desde la sesión «Búsqueda Empleo» (todo menos Comercio Internacional). Árbitro: 8/10, PASA.
+- `CV_Adonis_Gonzalez_Cambon-v4.pdf` = el PDF de esa sesión. Se publicaría con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`.
+- Sin publicar todavía: falta el OK de Adonis. Al publicar, avisar a la sesión «Búsqueda Empleo».
