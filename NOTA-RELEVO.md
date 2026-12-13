@@ -23,7 +23,7 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 ## Decisiones de Adonis (no cambiar sin preguntar)
 - **Disponibilidad:** «Incorporación inmediata». Busca puesto en compras, logística o gestión de transporte y flotas, en A Coruña.
 - **Portada (desde v13, 13-12-2026):** dos cifras, el 11 (años) y +2.000 € al mes de ahorro, y el teléfono visible. Oficio: «Compras · Aprovisionamiento · Logística · Transporte».
-- **Comercio Internacional:** en la web se queda «4 módulos pendientes» (decisión de Adonis). El PDF v4, hecho en la sesión «Búsqueda Empleo», dice «último módulo en el curso 2027-28»: pendiente de alinear.
+- **Comercio Internacional:** en la web se queda «4 módulos pendientes» (decisión de Adonis). El PDF v5 (= v03 de la sesión «Búsqueda Empleo») ya dice lo mismo. Adonis confirma que «he vaciado máquinas en fábrica» es cierto y se queda.
 - **IA:** solo ChatGPT, Claude, Gemini, Perplexity y Copilot.
 - **Homologación:** «Homologación como Gestor de Transporte».
 - **Sistemas e inglés:** Oracle OTM como TMS. Inglés B1–B2, sin certificar.
@@ -49,5 +49,5 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 
 ## v13 (13-12-2026), en preparación
 - `index-v13.html` con los cambios pedidos desde la sesión «Búsqueda Empleo» (todo menos Comercio Internacional). Árbitro: 8/10, PASA.
-- `CV_Adonis_Gonzalez_Cambon-v4.pdf` = el PDF de esa sesión. Se publicaría con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`.
+- `CV_Adonis_Gonzalez_Cambon-v5.pdf` = el PDF v03 de esa sesión (el v4 = su v02, descartado). Se publicaría con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`.
 - Sin publicar todavía: falta el OK de Adonis. Al publicar, avisar a la sesión «Búsqueda Empleo».
