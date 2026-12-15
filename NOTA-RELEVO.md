@@ -1,7 +1,7 @@
 # Nota de relevo · web-CV de Adonis
 
 **Fecha:** 13 de diciembre de 2026
-**Publicado (versión 17 + PDF v10) en dos sitios, siempre a la vez:**
+**Publicado (versión 19 + PDF v12) en dos sitios, siempre a la vez:**
 - claude.ai: https://claude.ai/artifact/R1Qn7xeyqyV2XCxEeQgfoG (el enlace de LinkedIn)
 - Cloudflare Pages: https://adonis-gonzalez-cambon.pages.dev (proyecto `adonis-gonzalez-cambon`, cuenta de Adonis)
 
@@ -14,10 +14,10 @@ La clave guardada en el entorno no sirve para la subida de archivos de Pages (el
 Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto → Crear implementación). Pages redirige `/recorrido.html` a `/recorrido` y el `#embed` se conserva.
 
 ## Qué está publicado
-- `index-v17.html` como página (en Cloudflare, como `index.html`).
+- `index-v19.html` como página (en Cloudflare, como `index.html`).
 - `recorrido-v4.html` publicado como `recorrido.html` (prácticas oct – dic 2025) y `formacion.html` (= formacion-v5).
 - `img/adonis.jpg`.
-- `CV_Adonis_Gonzalez_Cambon-v10.pdf` (= v09 de la sesión «Búsqueda Empleo»), que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
+- `CV_Adonis_Gonzalez_Cambon-v12.pdf` (= v11 de la sesión «Búsqueda Empleo»), que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
 - El PDF se genera desde `cv-pdf/cv-pdf-v3.html` (Playwright, A4, una página). El PDF antiguo sigue en la raíz, sin tocar.
 
 ## Decisiones de Adonis (no cambiar sin preguntar)
@@ -73,3 +73,6 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 - Frase fijada más corta: «¿UN COSTE MEJORABLE?» / «LO OPTIMIZO.», .pin 135vh.
 - Oficio «Comprador · …», resumen «Comprador y técnico de aprovisionamiento y logística…», Ain con rentings/telefonía/copias y control de stock, habilidades nuevas (inventarios, previsión/KPI, picking SGA/WMS, rutas), AyF 2014.
 - Decisiones de Adonis: punto azul tras CAMBÓN se queda; fechas de la web «Jun – sep 2026» (no numéricas); prácticas Estrella Galicia oct – dic 2025; sin Power BI.
+
+## v19 (15-12-2026), PUBLICADA en claude.ai y Cloudflare
+- Ain Active: «Gestión de la documentación CAE en las plataformas de clientes (Inditex, Gas Natural, Endesa, Enel).» Sin «primeros 3 meses» (decisión de Adonis). La v18 se descartó sin publicar.
