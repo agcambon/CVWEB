@@ -34,7 +34,9 @@ button:focus-visible{outline:2px solid var(--az);outline-offset:3px}
 .tick i{width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--go);margin-left:8px;transition:all .3s}
 .tick.ok{color:var(--gr)}
 .tick span{line-height:1.2}
-.tick small{display:block;font-size:11px;font-weight:400;opacity:.85;white-space:nowrap}
+.tick small{display:block;font-size:12px;font-weight:400;opacity:.85;white-space:nowrap}
+.tick.dos{align-items:flex-start;transform:translateY(-8px)}
+.tick.dos i{margin-top:1px}
 .tick.cerca span{opacity:0}
 .tick.ok i{background:var(--az);border-color:var(--az)}
 .marca{position:absolute;left:0;transform:translateY(-50%);display:flex;align-items:center;gap:10px;pointer-events:none}
@@ -60,7 +62,8 @@ h2{font-family:var(--disp);font-weight:400;font-size:clamp(26px,3.4vw,46px);line
 h1{font-size:24px;white-space:nowrap}
 .ctl{gap:8px}
 button{padding:0 12px;font-size:13px;min-height:38px;white-space:nowrap}
-.esc{grid-template-columns:64px minmax(0,1fr);gap:14px;margin-top:14px}
+.esc{grid-template-columns:88px minmax(0,1fr);gap:12px;margin-top:14px}
+.tick small{white-space:normal}
 .riel,.hecho{left:7px}
 .tick{gap:8px}
 .tick i{margin-left:3px}
@@ -103,7 +106,7 @@ const EMB=location.hash==='#embed';if(EMB)document.documentElement.classList.add
 const CH=[
  {y0:2007,y1:2008.5,dur:2,lab:'2007',anos:'2007 – 2008',puesto:'Operario de logística, mozo de almacén y ayudante de estibador',emp:'Inditex · Inosa · TMGA · Pérez Torres',pts:['Carga, descarga y estiba en muelles, buques, camiones y almacenes.','Paletizado, clasificación de producto y gestión de almacén.']},
  {y0:2008.5,y1:2015,dur:2,lab:'2008',anos:'2008 – 2015',puesto:'Cajero-vendedor en estaciones de servicio',emp:'Campsared · delegación de Repsol, A Coruña',pts:['Venta activa y cruzada.']},
- {y0:2015,y1:2019,dur:4.5,lab:'2015<br><small>Inicio<br>en compras</small>',anos:'2015 – 2019',puesto:'Responsable de compras y flota del grupo',emp:'Ain Active',pts:['Compras para centrales hidroeléctricas y parques eólicos.','Gestión integral de la flota: rentings y talleres.','Envíos, maquinaria y medios auxiliares.']},
+ {y0:2015,y1:2019,dur:4.5,lab:'2015<br><small>Inicio en compras</small>',anos:'2015 – 2019',puesto:'Responsable de compras y flota del grupo',emp:'Ain Active',pts:['Compras para centrales hidroeléctricas y parques eólicos.','Gestión integral de la flota: rentings y talleres.','Envíos, maquinaria y medios auxiliares.']},
  {y0:2019,y1:2025.67,dur:3.5,lab:'2019',anos:'2019 – 2025',puesto:'Técnico de compras de material eléctrico',emp:'Nordés Ancín',pts:['Material eléctrico y subcontratas para obras en España y Europa.','Negociación de precios, calidades, formas de pago e incoterms.']},
  {y0:2025.67,y1:2026.75,dur:2.6,lab:'2025',anos:'2025 – 2026',puesto:'Prácticas en logística y planificación de transporte',emp:'Estrella Galicia',pts:['Planificación de transportes y resolución de incidencias con transportistas, fábricas y almacenes.','SAP y Oracle OTM (TMS).']},
  {y0:2026.75,y1:2026.95,dur:1.8,lab:'Hoy',anos:'Hoy',puesto:'Busco puesto en compras, logística o gestión de transporte y flotas',emp:'Arteixo · A Coruña · Incorporación inmediata',pts:['Cursando el Máster en IA Aplicada y Optimización de Procesos.','Homologación como Gestor de Transporte (mercancías y viajeros). Carnés B, C y D.']}
@@ -130,7 +133,7 @@ const chAt=t=>{let a=0;for(let i=0;i<CH.length;i++){if(t<a+CH[i].dur||i===CH.len
 const yearAt=t=>{const {i,f}=chAt(t),c=CH[i];return c.y0+(c.y1-c.y0)*f};
 const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 
-$('ticks').innerHTML=CH.map((c,i)=>`<div class="tick" id="k${i}" style="top:${pos(c.y0)}%"><i></i><span>${c.lab}</span></div>`).join('');
+$('ticks').innerHTML=CH.map((c,i)=>`<div class="tick${String(c.lab).includes('<br>')?' dos':''}" id="k${i}" style="top:${pos(c.y0)}%"><i></i><span>${c.lab}</span></div>`).join('');
 
 let s=0,playing=false,loop=true,last=0,finT=0,cur=-1,shown=0,cambiando=false,raf=0,tmo=0;
 const blq=$('bloque');

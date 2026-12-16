@@ -35,7 +35,9 @@ button:focus-visible{outline:2px solid var(--az);outline-offset:3px}
 .tick.ok{color:var(--gr)}
 .tick.on span{color:var(--ink)}
 .tick span{max-width:9.5em;line-height:1.2}
-.tick small{display:block;font-size:11px;font-weight:400;opacity:.85;white-space:nowrap}
+.tick small{display:block;font-size:12px;font-weight:400;opacity:.85;white-space:nowrap}
+.tick.dos{align-items:flex-start;transform:translateY(-8px)}
+.tick.dos i{margin-top:1px}
 .tick span{margin-left:6px}
 .tick.ok i{background:var(--az);border-color:var(--az)}
 .marca{position:absolute;left:0;transform:translateY(-50%);display:flex;align-items:center;gap:10px;pointer-events:none}
@@ -133,7 +135,7 @@ const chAt=t=>{let a=0;for(let i=0;i<CH.length;i++){if(t<a+CH[i].dur||i===CH.len
 const yearAt=t=>{const {i,f}=chAt(t);return i+f};
 const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 
-$('ticks').innerHTML=CH.map((c,i)=>`<div class="tick" id="k${i}" style="top:${pos(i)}%"><i></i><span>${c.lab}</span></div>`).join('');
+$('ticks').innerHTML=CH.map((c,i)=>`<div class="tick${String(c.lab).includes('<br>')?' dos':''}" id="k${i}" style="top:${pos(i)}%"><i></i><span>${c.lab}</span></div>`).join('');
 
 let s=0,playing=false,loop=true,last=0,finT=0,cur=-1,shown=0,cambiando=false,raf=0,tmo=0;
 const blq=$('bloque');
