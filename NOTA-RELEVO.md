@@ -14,7 +14,7 @@ La clave guardada en el entorno no sirve para la subida de archivos de Pages (el
 Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto → Crear implementación). Pages redirige `/recorrido.html` a `/recorrido` y el `#embed` se conserva.
 
 ## Qué está publicado
-- `index-v23.html` como página (en Cloudflare, como `index.html`).
+- `index-v24.html` como página (en Cloudflare, como `index.html`).
 - `recorrido-v5.html` publicado como `recorrido.html` y `formacion-v6.html` publicado como `formacion.html`.
 - `img/adonis.jpg`.
 - `CV_Adonis_Gonzalez_Cambon-v12.pdf` (= v11 de la sesión «Búsqueda Empleo»), que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
@@ -92,3 +92,7 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 
 ## v23 (16-12-2026), PUBLICADA en claude.ai y Cloudflare
 - Menú en móvil (≤900 px): segunda fila con Experiencia, Habilidades, Formación y Contacto (antes ocultos). scroll-padding-top 124 px y portada con padding-top 136 px en móvil para que el menú no tape nada.
+
+## v24 (16-12-2026), PUBLICADA en claude.ai y Cloudflare
+- Menú móvil: enlaces en una sola línea (nowrap) con letra clamp(10px, 3.1vw, 13px) y un pequeño script que reduce la letra si no caben (móviles con letra del sistema grande). Probado de 320 a 412 px y con zoom 1,15–1,6.
+- Oficio: «Comprador&nbsp;· Aprovisionamiento»: si corta la línea, el punto queda al final y no al principio.
