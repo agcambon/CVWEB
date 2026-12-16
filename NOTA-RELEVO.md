@@ -1,7 +1,7 @@
 # Nota de relevo · web-CV de Adonis
 
 **Fecha:** 13 de diciembre de 2026
-**Publicado (versión 19 + PDF v12) en dos sitios, siempre a la vez:**
+**Publicado (versión 20 + PDF v12) en dos sitios, siempre a la vez:**
 - claude.ai: https://claude.ai/artifact/R1Qn7xeyqyV2XCxEeQgfoG (el enlace de LinkedIn)
 - Cloudflare Pages: https://adonis-gonzalez-cambon.pages.dev (proyecto `adonis-gonzalez-cambon`, cuenta de Adonis)
 
@@ -14,8 +14,8 @@ La clave guardada en el entorno no sirve para la subida de archivos de Pages (el
 Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto → Crear implementación). Pages redirige `/recorrido.html` a `/recorrido` y el `#embed` se conserva.
 
 ## Qué está publicado
-- `index-v19.html` como página (en Cloudflare, como `index.html`).
-- `recorrido-v4.html` publicado como `recorrido.html` (prácticas oct – dic 2025) y `formacion.html` (= formacion-v5).
+- `index-v20.html` como página (en Cloudflare, como `index.html`).
+- `recorrido-v5.html` publicado como `recorrido.html` y `formacion-v6.html` publicado como `formacion.html`.
 - `img/adonis.jpg`.
 - `CV_Adonis_Gonzalez_Cambon-v12.pdf` (= v11 de la sesión «Búsqueda Empleo»), que se publica con el nombre `CV_Adonis_Gonzalez_Cambon.pdf`. Su enlace «Ver CV interactivo» apunta a pages.dev.
 - El PDF se genera desde `cv-pdf/cv-pdf-v3.html` (Playwright, A4, una página). El PDF antiguo sigue en la raíz, sin tocar.
@@ -79,3 +79,9 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 
 ## Firma de correo (16-12-2026)
 - `img/firma-roles.gif` (GIF 640×40 de la sesión «Búsqueda Empleo») publicado solo en Cloudflare: /img/firma-roles.gif. La firma enlaza a esa ruta y a /img/adonis.jpg: no mover ni renombrar ninguno. Incluirlo en cada despliegue de Cloudflare.
+
+## v20 (16-12-2026), PUBLICADA en claude.ai y Cloudflare (árbitro 9/10; diseñador y orientador consultados)
+- Menú: «Adonis González Cambón» (13 px; se oculta por debajo de 440 px). Enlaces del menú centrados en escritorio.
+- Desplegables: «Ver mi experiencia año a año» / «Ver mi formación año a año», sin subtítulo (propuesta del orientador aceptada por Adonis).
+- Recorrido v5: hito 2015 con «Inicio en compras». Formación v6: «Base» → «Hasta 2014».
+- Cada despliegue de Cloudflare incluye img/firma-roles.gif.
