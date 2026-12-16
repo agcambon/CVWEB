@@ -76,3 +76,6 @@ Alternativa: Adonis arrastra el zip en el panel (Workers y Pages → proyecto �
 
 ## v19 (15-12-2026), PUBLICADA en claude.ai y Cloudflare
 - Ain Active: «Gestión de la documentación CAE en las plataformas de clientes (Inditex, Gas Natural, Endesa, Enel).» Sin «primeros 3 meses» (decisión de Adonis). La v18 se descartó sin publicar.
+
+## Firma de correo (16-12-2026)
+- `img/firma-roles.gif` (GIF 640×40 de la sesión «Búsqueda Empleo») publicado solo en Cloudflare: /img/firma-roles.gif. La firma enlaza a esa ruta y a /img/adonis.jpg: no mover ni renombrar ninguno. Incluirlo en cada despliegue de Cloudflare.
